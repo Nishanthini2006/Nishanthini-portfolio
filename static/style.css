@@ -1456,3 +1456,30 @@ html { scroll-behavior: smooth; }
 .ty nav::after { display: none !important; }
 
 .heart { color: #e0567a; font-size: 16px; }
+@media (max-width: 768px) {
+  .hero { flex-direction: column !important; height: auto !important; }
+
+  .hero-image {
+    display: block !important;
+    width: 100% !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  .hero-image img {
+    display: block !important;
+    width: 70% !important;
+    height: auto !important;
+    margin: 20px auto !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  .certificates-grid { grid-template-columns: 1fr !important; }
+  .certificate-card img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
